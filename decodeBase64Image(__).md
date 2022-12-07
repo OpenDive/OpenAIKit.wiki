@@ -1,7 +1,7 @@
 # decodeBase64Image(\_:)
 
 <dl>
-<dt><code>os(iOS) || os(tvOS)</code></dt>
+<dt><code>os(iOS) || os(tvOS) || os(watchOS)</code></dt>
 <dd>
 
 Input a `Base64` image binary `String` to receive an `UIImage` object.
