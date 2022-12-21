@@ -8,6 +8,18 @@ public struct ImageVariationParameters
 
 ## Initializers
 
+### `init(imageData:numberOfImages:resolution:responseFormat:user:)`
+
+``` swift
+public init(
+        imageData: Data,
+        @Clamped(range: 1...10) numberOfImages: Int = 1,
+        resolution: ImageResolutions = .large,
+        responseFormat: ResponseFormat = .url,
+        user: String? = nil
+    ) throws 
+```
+
 ### `init(image:numberOfImages:resolution:responseFormat:user:)`
 
 <dl>
