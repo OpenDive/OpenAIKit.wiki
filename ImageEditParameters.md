@@ -10,6 +10,20 @@ public struct ImageEditParameters
 
 ### `init(image:mask:prompt:numberOfImages:resolution:responseFormat:user:)`
 
+``` swift
+public init(
+        image: Data,
+        mask: Data,
+        prompt: String,
+        @Clamped(range: 1...10) numberOfImages: Int = 1,
+        resolution: ImageResolutions = .large,
+        responseFormat: ResponseFormat = .url,
+        user: String? = nil
+    ) throws 
+```
+
+### `init(image:mask:prompt:numberOfImages:resolution:responseFormat:user:)`
+
 <dl>
 <dt><code>os(iOS) || os(tvOS) || os(watchOS)</code></dt>
 <dd>
