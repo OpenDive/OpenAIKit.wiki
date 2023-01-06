@@ -1,7 +1,5 @@
 # Types
 
-  - [HTTPMethod](./HTTPMethod):
-    Uses URLRequest to set up a HTTPMethod, and implement default values for the method cases.
   - [FileStatus](./FileStatus):
     The uploaded status of the file.
   - [FineTuneEventInfo](./FineTuneEventInfo):
@@ -24,6 +22,8 @@
     OpenAIKit errors that are thrown depending on the context.
   - [OpenAIObject](./OpenAIObject):
     A specific type of object that OpenAI has responded with.
+  - [HTTPMethod](./HTTPMethod):
+    Uses URLRequest to set up a HTTPMethod, and implement default values for the method cases.
   - [CompletionParameters](./CompletionParameters):
     Parameter struct used for creating GPT3 completions.
   - [EditParameters](./EditParameters):
@@ -101,11 +101,6 @@
 
 # Global Functions
 
-  - [retrieveJsonLine(\_:​with:​apiKey:​)](./retrieveJsonLine\(__with_apiKey_\)):
-    Used for parsing `.jsonl` files when retrieving fine-tuning files from OpenAI's server.
-  - [decodeUrl(\_:​with:​apiKey:​body:​method:​bodyRequired:​formSubmission:​)](./decodeUrl\(__with_apiKey_body_method_bodyRequired_formSubmission_\)):
-    Decode a `URL` to the type `T` using either `asyncData()` for the Production Server;
-    or using `decode()` for the Mock Server.
   - [decodeBase64Image(\_:​)](./decodeBase64Image\(__\)):
     Input a `Base64` image binary `String` to receive an `UIImage` object.
   - [decodeBase64Image(\_:​)](./decodeBase64Image\(__\)):
@@ -130,3 +125,8 @@
   - [listFineTuneEvents(fineTune:​)](./listFineTuneEvents\(fineTune_\))
   - [deleteFineTuneModel(model:​)](./deleteFineTuneModel\(model_\))
   - [checkContentPolicy(parameters:​)](./checkContentPolicy\(parameters_\))
+  - [retrieveJsonLine(\_:​with:​apiKey:​)](./retrieveJsonLine\(__with_apiKey_\)):
+    Used for parsing `.jsonl` files when retrieving fine-tuning files from OpenAI's server.
+  - [decodeUrl(\_:​with:​apiKey:​body:​method:​bodyRequired:​formSubmission:​)](./decodeUrl\(__with_apiKey_body_method_bodyRequired_formSubmission_\)):
+    Decode a `URL` to the type `T` using either `asyncData()` for the Production Server;
+    or using `decode()` for the Mock Server.
