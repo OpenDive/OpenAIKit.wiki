@@ -8,18 +8,18 @@ public struct Configuration
 
 ## Initializers
 
-### `init(organization:apiKey:)`
+### `init(organizationId:apiKey:)`
 
 ``` swift
-public init(organization: String, apiKey: String) 
+public init(organizationId: String, apiKey: String) 
 ```
 
 ## Properties
 
-### `organization`
+### `organizationId`
 
-The organization name of the user.
+The organization ID of the user.
 
 ``` swift
-public let organization: String
+public let organizationId: String
 ```
