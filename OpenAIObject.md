@@ -44,6 +44,14 @@ A text completion object.
 case textCompletion = "text_completion"
 ```
 
+### `chatCompletion`
+
+A Chat Completion.
+
+``` swift
+case chatCompletion = "chat.completion"
+```
+
 ### `edit`
 
 An edit object.

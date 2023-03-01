@@ -1,6 +1,11 @@
 <details>
 <summary>Types</summary>
 
+  - [ChatChoice](./ChatChoice)
+  - [ChatMessage](./ChatMessage)
+  - [ChatParameters](./ChatParameters)
+  - [ChatResponse](./ChatResponse)
+  - [ChatRole](./ChatRole)
   - [Choice](./Choice)
   - [CompletionParameters](./CompletionParameters)
   - [CompletionResponse](./CompletionResponse)
@@ -63,6 +68,7 @@
   - [decodeUrl(\_:with:apiKey:body:method:bodyRequired:formSubmission:)](./decodeUrl\(__with_apiKey_body_method_bodyRequired_formSubmission_\))
   - [deleteFile(fileId:)](./deleteFile\(fileId_\))
   - [deleteFineTuneModel(model:)](./deleteFineTuneModel\(model_\))
+  - [generateChatCompletion(parameters:)](./generateChatCompletion\(parameters_\))
   - [generateCompletion(parameters:)](./generateCompletion\(parameters_\))
   - [generateEdit(parameters:)](./generateEdit\(parameters_\))
   - [generateImageEdits(parameters:)](./generateImageEdits\(parameters_\))

@@ -1,5 +1,7 @@
 # Types
 
+  - [ChatRole](./ChatRole):
+    Used for selecting who sent the message
   - [FileStatus](./FileStatus):
     The uploaded status of the file.
   - [FineTuneEventInfo](./FineTuneEventInfo):
@@ -24,6 +26,7 @@
     A specific type of object that OpenAI has responded with.
   - [HTTPMethod](./HTTPMethod):
     Uses URLRequest to set up a HTTPMethod, and implement default values for the method cases.
+  - [ChatParameters](./ChatParameters)
   - [CompletionParameters](./CompletionParameters):
     Parameter struct used for creating GPT3 completions.
   - [EditParameters](./EditParameters):
@@ -42,6 +45,7 @@
     Parameter struct used for generating image variation(s).
   - [ContentPolicyParameters](./ContentPolicyParameters):
     The parameter struct used for the Moderations endpoint
+  - [ChatResponse](./ChatResponse)
   - [CompletionResponse](./CompletionResponse):
     Completion Response from OpenAI
   - [EditResponse](./EditResponse):
@@ -84,6 +88,10 @@
     The struct sent from the Moderations endpoint.
   - [ContentPolicyResult](./ContentPolicyResult):
     The result of the moderation check from the Moderations endpoint.
+  - [ChatChoice](./ChatChoice):
+    The output choice for the Chat Ednpoint.
+  - [ChatMessage](./ChatMessage):
+    The chat message object used for each chat conversation message.
   - [Choice](./Choice):
     The output completion / edit of the Completions and Edits endpoints.
   - [Configuration](./Configuration):
@@ -109,6 +117,7 @@
   - [retrieveModel(modelId:​)](./retrieveModel\(modelId_\))
   - [generateCompletion(parameters:​)](./generateCompletion\(parameters_\))
   - [generateEdit(parameters:​)](./generateEdit\(parameters_\))
+  - [generateChatCompletion(parameters:​)](./generateChatCompletion\(parameters_\))
   - [createImage(parameters:​)](./createImage\(parameters_\))
   - [generateImageEdits(parameters:​)](./generateImageEdits\(parameters_\))
   - [generateImageVariations(parameters:​)](./generateImageVariations\(parameters_\))
